@@ -27,9 +27,9 @@ SimpleWebSerial WebSerial;
 Adafruit_PWMServoDriver servo = Adafruit_PWMServoDriver();
 LiquidCrystal lcd(LCD_RS, LCD_EN, LCD1_D4, LCD1_D5, LCD1_D6, LCD1_D7);
 
-void setup()
-{
+void setup() {
     init(servo, lcd);
+
     Debug::enabled = false;
     Debug::eepromEnabled = false;
 
@@ -42,10 +42,11 @@ void setup()
         if (zone == 1)
             ENC_ZONE_B = value;
     });
+
+    RelayControl::setRelay(17, true);
 }
 
-void loop()
-{
+void loop() {
 
     WebSerial.check();
     WebState::send(WebSerial);
