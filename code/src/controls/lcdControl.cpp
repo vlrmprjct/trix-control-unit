@@ -51,13 +51,4 @@ namespace LCDControl {
         lcd.print(value);
     }
 
-
-
-    void resetLCD(int buttonPin, LiquidCrystal& lcd) {
-        if (digitalRead(buttonPin) == LOW) return;
-        lcd.clear();
-        lcd.print("RST");
-        delay(1000);
-    }
-
 }

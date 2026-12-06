@@ -51,9 +51,6 @@ void loop() {
     WebSerial.check();
     WebState::send(WebSerial);
 
-    // LCD RESET ##################################################################################
-    LCDControl::resetLCD(LCD_RST, lcd);
-
     // TIMER ######################################################################################
     static unsigned long startTimer;
 
