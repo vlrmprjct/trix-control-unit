@@ -97,8 +97,8 @@ inline void init(Adafruit_PWMServoDriver& servo, LiquidCrystal& lcd) {
     LCDControl::print(lcd, 0, 19, 1, FIRMWARE_VERSION);
     delay(2000);
 
-    // RESET LCD DOT MATRIX IN CASE OF WEIRD CHARACTERS ###########################################
-    pinMode(LCD_RST, INPUT);
+    // SETTINGS MENU BUTTON ########################################################################
+    pinMode(BTN_MENU, INPUT);
 
     // CLEAR EEPROM ###############################################################################
     // Eeprom::clear();

@@ -17,7 +17,7 @@ This file documents the complete pin assignment of the Arduino Mega for the mode
 | 40 | LCD1_D5 | Data line 5 |
 | 42 | LCD1_D6 | Data line 6 |
 | 44 | LCD1_D7 | Data line 7 |
-| 27 | LCD_RST | Reset line |
+| 27 | BTN_MENU | Settings menu button |
 
 **Wire colors:**
 - *(not documented)*
@@ -141,7 +141,7 @@ This file documents the complete pin assignment of the Arduino Mega for the mode
 | 24 | BTN_LATCH | Button Control | OUTPUT |
 | 25 | - | - | Not used |
 | 26 | - | - | Not used |
-| 27 | LCD_RST | LCD Display | INPUT (Reset) |
+| 27 | BTN_MENU | LCD Display | INPUT (Settings menu) |
 | 28 | ENC_ZONE_A_DT | Encoder Zone A | INPUT_PULLUP |
 | 29 | ENC_ZONE_B_DT | Encoder Zone B | INPUT_PULLUP |
 | 30 | - | - | Not used |

@@ -39,7 +39,7 @@ const int LCD1_D5 = 40;
 const int LCD1_D6 = 42;
 const int LCD1_D7 = 44;
 
-const int LCD_RST = 27;
+const int BTN_MENU = 27; // SETTINGS MENU OPEN / CLOSE (ACTIVE HIGH)
 
 // BUTTON CTRL
 const int BTN_DATA   = 22;  // PURPLE
