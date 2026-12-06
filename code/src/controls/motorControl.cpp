@@ -14,7 +14,7 @@ static bool rampDownActive = false;
 static int  rampDownStep   = 0;
 static int  rampDownValue  = 0;
 static const int RAMP_DOWN_STEPS = 120;  // TOTAL ITERATIONS @ 25MS = 3.0S
-static const int RAMP_DOWN_MIN   = 42;   // MINIMUM OUTPUT NEVER STALL
+static const int RAMP_DOWN_MIN   = 70;   // MINIMUM OUTPUT NEVER STALL
 static const float RAMP_DOWN_EXP = 1.5f; // CURVE EXPONENT: 1=LINEAR, 2=GENTLE, 3=STEEP
 
 namespace MotorControl {

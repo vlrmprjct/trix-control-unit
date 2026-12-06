@@ -26,7 +26,7 @@ const int REED_COUNT = 32;
 const int RELAY_COUNT = 24;
 
 // ENCODER DEFAULTS
-const int ENC_MIN = 40;
+const int ENC_MIN = 30;
 const int ENC_MAX = 255;
 
 
